@@ -1,0 +1,19 @@
+{
+  "common": {
+    "appName": "SiteAI Score",
+    "analyze": "Analyze",
+    "cancel": "Cancel",
+    "login": "Login",
+    "logout": "Logout",
+    "signup": "Sign Up"
+  },
+  "landing": {
+    "headline": "See how well AI reads and cites your website",
+    "placeholder": "https://yoursite.com",
+    "freeLimit": "3 free/day without login · 10/day with login"
+  },
+  "errors": {
+    "invalidUrl": "Invalid URL format (e.g. https://example.com)",
+    "dailyLimit": "Daily limit reached."
+  }
+}

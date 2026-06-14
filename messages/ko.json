@@ -1,0 +1,19 @@
+{
+  "common": {
+    "appName": "SiteAI Score",
+    "analyze": "분석 시작",
+    "cancel": "취소",
+    "login": "로그인",
+    "logout": "로그아웃",
+    "signup": "회원가입"
+  },
+  "landing": {
+    "headline": "AI가 내 사이트를 얼마나 잘 읽고 인용하는지 점수로 확인하세요",
+    "placeholder": "https://yoursite.com",
+    "freeLimit": "비로그인 일 3회 무료 · 로그인 시 일 10회"
+  },
+  "errors": {
+    "invalidUrl": "올바른 URL 형식이 아닙니다 (예: https://example.com)",
+    "dailyLimit": "오늘 무료 분석 횟수를 모두 사용했습니다."
+  }
+}
